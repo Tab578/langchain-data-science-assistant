@@ -1,0 +1,8 @@
+# Secrets and local environment files
+.env
+*.env
+# Local database created by the notebook
+sample.db
+# Python and notebook clutter
+__pycache__/
+.ipynb_checkpoints/

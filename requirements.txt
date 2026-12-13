@@ -1,0 +1,15 @@
+openai==1.7.1
+langchain==0.1.0
+langchain-core==0.1.10
+langchain_experimental==0.0.49
+tiktoken
+pypdf
+faiss-cpu
+google-search-results
+cohere
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+tensorflow
